@@ -81,3 +81,16 @@
 - 📅 Tag roadmap : M2
 
 ---
+
+### Story 7 : Simplifier l'interface
+
+**En tant que** utilisateur,  
+**je veux** naviguer sur une interface simple et épurée
+**afin de** trouver rapidement l'information recherchée sans distraction ni surcharge visuelle.
+
+- 🎯 Objectif : Réduire les éléments visuels non essentiels
+- 🧱 BP associée : Concevoir une interface simple, sobre et centrée sur les besoins utilisateurs.
+- 🛠️ KPI : Réduction du nombre de composants affichés à l'écran.
+- 📅 Tag roadmap : M2
+
+---
