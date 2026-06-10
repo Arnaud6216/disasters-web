@@ -41,6 +41,28 @@
 - 🛠️ KPI : score accessibilité Lighthouse > 90
 - 📅 Tag roadmap : M4
 
-...
+---
+
+### Story 4 : Réduction du nombre de requêtes
+
+**En tant que** developpeur,  
+**je veux** réduire le nombre total de requêtes sur la page  
+**afin de** limiter les appels inutiles et améliorer les performances.
+
+- 🎯 Objectif : temps de chargement < 100
+- 🧱 BP associée : limiter le nombre de requêtes
+- 🛠️ KPI : Nombre affiché sur le plugin GreenIt
+- 📅 Tag roadmap : M2
 
 ---
+
+### Story 5 : Utilisation de police standard
+
+**En tant que** developpeur,  
+**je veux** utiliser une police système standard
+**afin de** réduire le poids des ressources téléchargées et améliorer les performances du site.
+
+- 🎯 Objectif : Supprimer les polices web externes non indispensables
+- 🧱 BP associée : Favoriser les polices standard
+- 🛠️ KPI : Nombre de polices externes : 8 → 0
+- 📅 Tag roadmap : M2
