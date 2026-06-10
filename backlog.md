@@ -64,5 +64,20 @@
 
 - 🎯 Objectif : Supprimer les polices web externes non indispensables
 - 🧱 BP associée : Favoriser les polices standard
-- 🛠️ KPI : Nombre de polices externes : 8 → 0
+- 🛠️ KPI : Nombre de polices externes : 6 → 0
 - 📅 Tag roadmap : M2
+
+---
+
+### Story 6 : Privilégier HTTP/2 au lieu de HTTP/1
+
+**En tant que** developpeur,  
+**je veux** utiliser utiliser le protocole HTTP/2
+**afin de** améliorer les performances de chargement et réduire les échanges réseau inutiles.
+
+- 🎯 Objectif : Migrer le site vers HTTP/2
+- 🧱 BP associée : Utiliser des protocoles réseau performants et à jour pour limiter les transferts et optimiser les temps de réponse.
+- 🛠️ KPI : Version du protocole utilisée : HTTP/1.1 → HTTP/2
+- 📅 Tag roadmap : M2
+
+---
